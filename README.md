@@ -1,8 +1,6 @@
 # 🛒 Kharedo Tech-Shop
 
-Kharedo Tech-Shop is a commission-based multi-vendor marketplace built with WordPress, WooCommerce, and Dokan.
-
-The platform allows multiple vendors to create their own stores, manage products, and sell online while the marketplace earns a commission on every successful sale.
+Kharedo Tech-Shop is a commission-based multi-vendor marketplace focused on gadgets and automotive parts. The platform is being built with WordPress, WooCommerce, and Dokan to provide a secure and user-friendly shopping experience for customers and vendors.
 
 ---
 
@@ -10,32 +8,31 @@ The platform allows multiple vendors to create their own stores, manage products
 
 🚧 Under Active Development
 
-The project is currently focused on building a secure, fast, and user-friendly marketplace.
+The marketplace is currently being developed and improved with new features and performance optimizations.
 
 ---
 
 ## ✨ Current Features
 
-- Vendor Registration
-- Vendor Dashboard
-- WooCommerce Integration
-- Product Listings
-- Product Categories
-- Shopping Cart
-- Secure Checkout
-- Mobile Responsive Design
+- Multi-vendor marketplace
+- Vendor registration and store management
+- Product listings
+- Product categories
+- Shopping cart
+- Secure checkout
+- Mobile-responsive design
 
 ---
 
 ## 📌 Planned Features
 
 - AI-powered product recommendations
-- Advanced product search
+- Advanced product search and filters
 - Order tracking
-- Wishlist
-- Customer reviews
+- Customer reviews and ratings
 - Vendor analytics dashboard
 - Performance optimization
+- Enhanced security features
 
 ---
 
@@ -52,9 +49,17 @@ The project is currently focused on building a secure, fast, and user-friendly m
 
 ---
 
+## 💼 Business Model
+
+Khareed Tech-Shop allows vendors to create their own stores and sell products through the platform.
+
+The marketplace earns a commission on each completed sale instead of charging vendors an upfront fee to open a store.
+
+---
+
 ## 🎯 Vision
 
-My goal is to build a trusted marketplace where vendors can easily sell products online while customers enjoy a secure and user-friendly shopping experience.
+My goal is to build a trusted online marketplace where customers can confidently purchase gadgets and automotive parts while giving vendors an affordable platform to grow their businesses.
 
 ---
 
@@ -63,8 +68,8 @@ My goal is to build a trusted marketplace where vendors can easily sell products
 - WordPress Development
 - WooCommerce Customization
 - Multi-vendor Marketplace Management
-- Website Optimization
-- UI/UX Design
+- Website Performance Optimization
+- User Experience (UX)
 - E-commerce Development
 
 ---
