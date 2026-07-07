@@ -1,6 +1,6 @@
 # 🛒 Kharedo Tech-Shop
 
-Kharedo Tech-Shop is a commission-based multi-vendor marketplace focused on gadgets and automotive parts. The platform is being built with WordPress, WooCommerce, and Dokan to provide a secure and user-friendly shopping experience for customers and vendors.
+A multi-vendor marketplace for gadgets and automotive parts built with WordPress, WooCommerce, and Dokan.
 
 ---
 
@@ -51,9 +51,11 @@ The marketplace is currently being developed and improved with new features and 
 
 ## 💼 Business Model
 
-Khareed Tech-Shop allows vendors to create their own stores and sell products through the platform.
+Kharedo Tech-Shop follows a commission-based marketplace model.
 
-The marketplace earns a commission on each completed sale instead of charging vendors an upfront fee to open a store.
+- Vendors can create their own online stores.
+- The platform specializes in gadgets and automotive parts.
+- Revenue is generated through commissions on completed sales.
 
 ---
 
